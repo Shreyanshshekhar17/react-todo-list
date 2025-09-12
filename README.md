@@ -22,10 +22,17 @@ Built with ⚡ **Vite + React**, styled using **plain CSS**, and designed for si
 - Vite
 - CSS
 
+---
+
+🚀 Live Demo
+
+https://github.com/Shreyanshshekhar17/react-todo-list.git
+
 ## Getting Started
 1. Clone the repo  
    ```bash
    git clone https://github.com/Shreyanshshekhar17/react-todo-list.git
+
 
 
 
