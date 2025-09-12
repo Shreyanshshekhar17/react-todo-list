@@ -37,7 +37,7 @@ https://github.com/Shreyanshshekhar17/react-todo-list.git
 
 ## 📸 Demo
 
-<img width="1906" height="909" alt="image" src="[https://github.Screenshot 2025-09-12 150019](https://shreyanshshekhar17.github.io/react-todo-list/)" />
+<img width="1906" height="909" alt="image" src="[https://shreyanshshekhar17.github.io/react-todo-list/)" />
 
 
 
