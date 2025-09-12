@@ -37,7 +37,7 @@ https://github.com/Shreyanshshekhar17/react-todo-list.git
 
 ## 📸 Demo
 
-![App Screenshot]("C:\Users\shrey\Desktop\mini-project\Todo-list\vite-project\src\assets\images\Screenshot 2025-09-12 150117.png")
+<img width="1906" height="909" alt="image" src="https://github.Screenshot 2025-09-12 150019" />
 
 
 
