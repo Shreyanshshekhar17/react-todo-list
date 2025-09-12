@@ -19,4 +19,4 @@ https://shreyanshshekhar17.github.io/react-todo-list/
 - 📱 **Responsive Design** – Works on desktop and mobile  
 
 
-
+<img width="1906" height="909" alt="image" src="https://github.com/user-attachments/assets/a2dc7fe8-6389-4cd3-9bad-9ae9ed52b41d" />
