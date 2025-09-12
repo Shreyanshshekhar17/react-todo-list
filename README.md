@@ -1,8 +1,7 @@
-# React Todo List
+# 📝 To-Do List Web App
 
-A simple and interactive To-Do List built with React + Vite.  
-Users can add tasks, mark them as completed, and delete them.  
-Styled with CSS for a clean, user-friendly interface.
+A simple and lightweight **To-Do List application** to manage daily tasks and boost productivity.  
+Built with ⚡ **Vite + React**, styled using **plain CSS**, and designed for simplicity.
 
 ## Tech Stack
 - React
@@ -13,4 +12,5 @@ Styled with CSS for a clean, user-friendly interface.
 1. Clone the repo  
    ```bash
    git clone https://github.com/Shreyanshshekhar17/react-todo-list.git
+
 
