@@ -17,3 +17,6 @@ https://shreyanshshekhar17.github.io/react-todo-list/
 - 🗑️ **Delete Tasks** – Remove tasks when done  
 - 📌 **Persistent Storage** – Saves tasks in LocalStorage  
 - 📱 **Responsive Design** – Works on desktop and mobile  
+
+
+
